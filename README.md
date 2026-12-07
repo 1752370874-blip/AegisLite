@@ -36,6 +36,7 @@ AegisLite（轻盾安全）是一个用 **C# / .NET 10 + WPF** 从零实现的 W
 
 | 文件 | 大小 | 下载 |
 | :-- | --: | :-- |
+| `AegisLite-Setup-1.0.0-x64.exe`（**一键安装版**，推荐） | 67.4 MB | [下载](https://github.com/1752370874-blip/AegisLite/releases/download/v1.0.0/AegisLite-Setup-1.0.0-x64.exe) |
 | `AegisLite.exe` | 72.4 MB | [下载](https://github.com/1752370874-blip/AegisLite/releases/download/v1.0.0/AegisLite.exe) |
 
 <sub>下载页：<https://1752370874-blip.github.io/AegisLite/></sub>
