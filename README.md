@@ -6,13 +6,17 @@
 
 **轻量杀毒为主，系统管家为辅的 Windows 原生安全套件**
 
+### 🌐 官方网站：[1752370874-blip.github.io/AegisLite](https://1752370874-blip.github.io/AegisLite/)
+
+[![官方网站 · 立即访问](https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99-%E7%AB%8B%E5%8D%B3%E8%AE%BF%E9%97%AE%20%E2%86%92-0078D4?style=for-the-badge)](https://1752370874-blip.github.io/AegisLite/)
+
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white)](https://github.com/1752370874-blip/AegisLite/releases)
 [![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![Engine](https://img.shields.io/badge/引擎-纯%20C%23%20原生实现-10B981)](#-核心理念)
 [![No Dependencies](https://img.shields.io/badge/NuGet%20依赖-0-34D399)](#-核心理念)
 [![License](https://img.shields.io/badge/License-Proprietary-red.svg)](LICENSE)
 
-[下载最新版](https://github.com/1752370874-blip/AegisLite/releases/latest) · [功能一览](#-13-个功能模块)
+[🌐 官方网站](https://1752370874-blip.github.io/AegisLite/) · [下载最新版](https://github.com/1752370874-blip/AegisLite/releases/latest) · [功能一览](#-13-个功能模块)
 
 </div>
 
@@ -39,7 +43,7 @@ AegisLite（轻盾安全）是一个用 **C# / .NET 10 + WPF** 从零实现的 W
 | `AegisLite-Setup-1.0.0-x64.exe`（**一键安装版**，推荐） | 67.4 MB | [下载](https://github.com/1752370874-blip/AegisLite/releases/download/v1.0.0/AegisLite-Setup-1.0.0-x64.exe) |
 | `AegisLite.exe` | 72.4 MB | [下载](https://github.com/1752370874-blip/AegisLite/releases/download/v1.0.0/AegisLite.exe) |
 
-<sub>下载页：<https://1752370874-blip.github.io/AegisLite/></sub>
+> 🌐 **官方网站：<https://1752370874-blip.github.io/AegisLite/>** — 完整功能说明、安装教程与常见问题都在这里。
 
 ---
 ## 💡 核心理念
